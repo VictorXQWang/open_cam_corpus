@@ -105,3 +105,9 @@ The data resource is described in:
   doi = {10.2139/ssrn.5012660},
   url = {https://ssrn.com/abstract=5012660}
 }
+
+## Updates and Feedback
+
+The corpus will be periodically updated as additional 10-K filings containing Critical Audit Matters become available.
+
+We welcome feedback, corrections, and suggestions regarding the corpus. Users are encouraged to verify observations that are central to their analyses against the original SEC filing using the filing URL supplied with each record.
